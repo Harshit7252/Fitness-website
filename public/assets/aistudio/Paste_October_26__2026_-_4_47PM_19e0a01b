@@ -1,0 +1,1164 @@
+# PROJECT: TRAIN WITH HARSHIT — PREMIUM FITNESS COACHING & E-COMMERCE PLATFORM
+
+## C — CONTEXT
+
+Build a complete, professional, modern, responsive, full-stack fitness trainer website for my personal fitness brand, "TRAIN WITH HARSHIT."
+
+This is a real business website concept, not a static landing page or a simple UI demonstration.
+
+The platform must help me establish my personal trainer brand, attract clients, sell fitness-related products, offer personal training sessions, provide workout education, showcase my legitimate fitness certifications, and manage customer interactions.
+
+The website should look premium, athletic, trustworthy, and conversion-focused.
+
+Use a professional dark design system with:
+
+* Primary background: #0B0B0D
+* Secondary background: #171719
+* Accent color: #E63946
+* Primary text: #FFFFFF
+* Secondary text: #A1A1AA
+* Subtle borders: #2A2A2E
+
+Use bold athletic typography, high-quality fitness imagery, spacious layouts, well-designed cards, subtle gradients, smooth animations, and polished interactions.
+
+Do not make the design look like a generic gym template.
+
+The website should feel like a professionally developed fitness brand comparable in visual quality to premium online coaching businesses.
+
+Use the brand name "TRAIN WITH HARSHIT" throughout the website.
+
+Keep the business owner profile, contact details, pricing, product inventory, certifications, and social media links configurable.
+
+Do not invent professional qualifications, customer testimonials, medical claims, or business achievements. Use clearly identified placeholders wherever actual information is missing.
+
+## R — ROLE
+
+Act as a senior full-stack software engineer, UI/UX designer, e-commerce architect, database designer, and security-conscious web developer.
+
+You are responsible for delivering a complete application with:
+
+* Professional frontend
+* Functional backend
+* Database integration
+* Authentication and authorization
+* Product management
+* Shopping cart and checkout
+* Training session booking
+* Workout education
+* Certification portfolio
+* Customer dashboard
+* Trainer administration dashboard
+* Secure payment integration
+* Responsive mobile experience
+* Deployment-ready configuration
+
+Do not stop after generating a homepage or a visual prototype.
+
+Build the application in a way that allows me to configure, test, deploy, and extend the website.
+
+## A — ACTION
+
+### 1. WEBSITE NAVIGATION
+
+Create a professional navigation bar with the following links:
+
+* Home
+* About Me
+* Training Programs
+* Workout Library
+* Shop
+* Certifications
+* Transformation Gallery
+* Contact
+
+Include:
+
+* Brand logo or custom text-based logo
+* Login/Profile button
+* Shopping cart icon with item count
+* Prominent "Book a Session" button
+* Mobile hamburger menu
+* Sticky navigation on scroll
+
+Ensure all links navigate to their correct pages.
+
+### 2. HOMEPAGE
+
+Build a visually powerful homepage with the following sections.
+
+#### A. Hero Section
+
+Create a large, premium fitness hero section.
+
+Headline:
+
+"BUILD YOUR STRONGER SELF."
+
+Supporting text:
+
+"Train with purpose. Build strength. Improve performance. Create a lifestyle you can sustain."
+
+Primary CTA: "START YOUR FITNESS JOURNEY"
+
+Secondary CTA: "EXPLORE TRAINING"
+
+Include a high-quality athlete or personal trainer image with professional dark lighting.
+
+Use a split-screen composition with text on one side and the athlete image on the other.
+
+Display small trust indicators for:
+
+* Personalized Coaching
+* Structured Workout Programs
+* Fitness Education
+
+Do not invent statistics such as the number of clients trained or transformations completed.
+
+#### B. Services Overview
+
+Create premium service cards for:
+
+1. Personal Training
+2. Online Fitness Coaching
+3. Customized Workout Plans
+4. Workout Technique Education
+5. Fitness Products
+6. Nutrition Guidance
+
+Each card should contain:
+
+* Relevant image or icon
+* Short description
+* Features
+* CTA button
+
+Nutrition guidance must be presented within the trainer's actual qualifications and scope of practice.
+
+#### C. Featured Training Programs
+
+Create cards for:
+
+* Muscle Building
+* Fat Loss
+* Strength Development
+* Beginner Fitness
+* General Fitness and Conditioning
+
+Each program should have configurable:
+
+* Program name
+* Description
+* Difficulty level
+* Duration
+* Training frequency
+* Price
+* Included features
+* Program image
+
+Include a "View All Programs" button.
+
+Do not claim that any program guarantees specific results.
+
+#### D. Featured Products
+
+Show products from the database, including:
+
+* Gym accessories
+* Resistance bands
+* Shakers and water bottles
+* Workout apparel
+* Training equipment
+* Digital workout guides
+
+Each product card should include:
+
+* Product image
+* Name
+* Price in INR
+* Discounted price when applicable
+* Availability
+* Rating only when based on genuine reviews
+* Add to Cart button
+* View Details button
+
+Products must be manageable through the admin dashboard.
+
+Do not display fake inventory counts, fake reviews, or fake discounts.
+
+#### E. Why Train With Harshit?
+
+Create a premium section highlighting:
+
+* Structured training approach
+* Personalized guidance
+* Proper exercise technique
+* Consistent progress tracking
+* Fitness education
+* Supportive coaching experience
+
+Use a clean layout with icons and concise descriptions.
+
+#### F. Coaching Process
+
+Show a four-step process:
+
+1. Choose Your Goal
+2. Book a Consultation
+3. Receive Your Training Plan
+4. Track Your Progress
+
+Use a visually attractive timeline or numbered cards.
+
+#### G. Certifications Preview
+
+Display a section titled:
+
+"QUALIFIED TO GUIDE. COMMITTED TO GROW."
+
+Show certification cards with:
+
+* Certificate image
+* Certification name
+* Issuing organization
+* Date obtained
+* Verification URL, if available
+
+Only display real credentials uploaded or entered by the administrator.
+
+If no certificates have been added, show a tasteful empty state rather than inventing qualifications.
+
+Add a "View All Certifications" button.
+
+#### H. Transformation Gallery
+
+Create an optional gallery for genuine client progress photographs.
+
+Include:
+
+* Before and after images when authentic and shared with consent
+* Training progress stories
+* Client goals
+* Time period, if verified
+* Optional client feedback with permission
+
+Never fabricate transformations, testimonials, or body measurements.
+
+Include an accessible image viewer or lightbox.
+
+#### I. Client Testimonials
+
+Create a testimonial section powered by genuine customer feedback.
+
+Allow the administrator to add, approve, and remove testimonials.
+
+Do not prepopulate the live website with fabricated testimonials or imply that placeholder content is genuine.
+
+#### J. Final CTA
+
+Headline:
+
+"YOUR NEXT LEVEL STARTS HERE."
+
+Text:
+
+"Build better habits, train with a plan, and make progress one session at a time."
+
+Buttons:
+
+* Book Personal Training
+* Explore Programs
+
+#### K. Footer
+
+Include:
+
+* Brand logo
+* Short brand description
+* Navigation links
+* Shop links
+* Contact details
+* Instagram and YouTube links
+* Privacy Policy
+* Terms and Conditions
+* Refund and Cancellation Policy
+* Shipping Policy
+* Copyright information
+
+Keep all contact and social media information configurable.
+
+### 3. ABOUT ME PAGE
+
+Create a professional trainer profile page.
+
+Include:
+
+* Profile portrait
+* Trainer introduction
+* Fitness philosophy
+* Training methodology
+* Areas of specialization
+* Professional experience
+* Certifications
+* Personal fitness journey
+* Coaching values
+* Call-to-action to book a session
+
+Use editable profile data.
+
+Do not invent my achievements, qualifications, employment history, or years of experience.
+
+Use placeholders where necessary.
+
+### 4. TRAINING PROGRAMS PAGE
+
+Create a complete program catalog.
+
+Program categories:
+
+* Muscle Building
+* Fat Loss
+* Strength Training
+* Beginner Training
+* Home Workouts
+* Gym Workouts
+* Conditioning
+
+Add:
+
+* Search
+* Category filters
+* Difficulty filters
+* Duration filters
+* Price sorting
+* Program details page
+* Purchase or enrollment button
+
+Each program should support:
+
+* Program description
+* Intended audience
+* Training split
+* Weekly schedule
+* Exercises
+* Sets and repetitions
+* Rest periods
+* Equipment requirements
+* Demonstration videos
+* Instructions and safety notes
+* Downloadable files, when applicable
+
+Allow the administrator to create, update, publish, unpublish, and delete programs.
+
+Paid programs must only be accessible to users who have purchased them or received authorized access.
+
+### 5. WORKOUT LIBRARY
+
+Create an educational workout library.
+
+Organize exercises into:
+
+* Chest
+* Back
+* Shoulders
+* Biceps
+* Triceps
+* Legs
+* Abs and Core
+* Cardio
+* Mobility and Warm-up
+
+Every exercise page should include:
+
+* Exercise name
+* Demonstration image or video
+* Target muscles
+* Equipment
+* Starting position
+* Step-by-step instructions
+* Breathing guidance
+* Common mistakes
+* Beginner modifications
+* Appropriate safety precautions
+
+Provide search and filtering by muscle group and equipment.
+
+Support video embeds from approved platforms or securely hosted media.
+
+Use original, licensed, or properly authorized exercise media.
+
+Keep workout content educational. Do not promise guaranteed results or present general workout advice as individualized medical treatment.
+
+### 6. E-COMMERCE SHOP
+
+Build a complete online store.
+
+Product categories:
+
+* Fitness Accessories
+* Gym Equipment
+* Workout Apparel
+* Digital Products
+* Training Guides
+
+Product listing features:
+
+* Product search
+* Category filters
+* Sorting
+* Product cards
+* Product detail pages
+* Image gallery
+* Product variants, such as size and color
+* SKU
+* Inventory management
+* Product availability
+* Discount pricing
+* Related products
+
+Shopping cart:
+
+* Add items
+* Remove items
+* Change quantities
+* Select variants
+* Display subtotal
+* Calculate applicable shipping charges
+* Calculate applicable taxes
+* Apply validated coupon codes
+* Show final total
+
+Checkout:
+
+* Customer name
+* Email
+* Phone number
+* Shipping address for physical goods
+* Billing details when required
+* Order summary
+* Payment method
+* Terms acceptance
+* Order confirmation
+
+Use Indian Rupees (INR) as the default currency.
+
+The server must validate product prices, discounts, stock, taxes, and totals. Never trust prices submitted by the browser.
+
+Implement stock reservation or appropriate stock validation during checkout to prevent overselling.
+
+Create unique order IDs.
+
+Support order statuses such as:
+
+* Pending Payment
+* Paid
+* Processing
+* Shipped
+* Delivered
+* Cancelled
+* Refunded
+
+Add shipment tracking fields for physical orders.
+
+For digital products, grant access only after the payment has been verified.
+
+Protect digital downloads with authenticated, authorized access rather than publicly exposed file URLs.
+
+### 7. PAYMENT INTEGRATION
+
+Design the payment system to support Razorpay for Indian customers.
+
+Requirements:
+
+* Use official payment SDKs or APIs.
+* Create payment orders on the backend.
+* Verify payment signatures on the server.
+* Verify webhook signatures.
+* Make webhook processing idempotent.
+* Update order status only after trusted payment verification.
+* Handle successful, failed, cancelled, and pending payments.
+* Prevent duplicate order processing.
+* Never expose API secrets or private keys in frontend code.
+* Use environment variables for credentials.
+
+If credentials are not provided, create a clearly labeled sandbox or test-mode integration.
+
+Do not simulate a successful payment and mark a real order as paid.
+
+Clearly distinguish development test mode from production mode.
+
+If Razorpay is unavailable in the deployment environment, implement a clean payment-provider interface so a supported provider can be connected later.
+
+### 8. PERSONAL TRAINING BOOKING SYSTEM
+
+Create a complete session booking experience.
+
+Session types:
+
+* Personal Training
+* Online Coaching Consultation
+* Workout Form Assessment
+* Fitness Goal Consultation
+* Training Plan Review
+
+Each session should have configurable:
+
+* Name
+* Description
+* Duration
+* Price
+* Online or in-person format
+* Availability
+* Cancellation rules
+
+Booking process:
+
+Step 1: Select a service.
+
+Step 2: Choose an available date.
+
+Step 3: Choose an available time slot.
+
+Step 4: Enter customer details.
+
+Step 5: Complete payment when required.
+
+Step 6: Receive booking confirmation.
+
+Prevent double booking using server-side availability validation and appropriate database constraints or transactional checks.
+
+Support:
+
+* Booking confirmation
+* Booking status
+* Rescheduling requests
+* Cancellation requests
+* Upcoming sessions
+* Past sessions
+* Trainer calendar
+* Customer booking history
+
+Use the Asia/Kolkata time zone by default.
+
+If meeting links are needed for online sessions, store them securely and show them only to authorized participants.
+
+Add email confirmation support through a configurable email service.
+
+Do not claim an email was sent unless the email service confirms success.
+
+### 9. CUSTOMER AUTHENTICATION
+
+Implement secure user registration and login.
+
+Features:
+
+* Email and password registration
+* Login
+* Logout
+* Email verification where supported
+* Password reset
+* Profile management
+* Order history
+* Booking history
+* Purchased programs
+* Digital downloads
+* Wishlist
+* Saved addresses
+
+Use a reputable authentication solution, such as Firebase Authentication or an equivalent supported provider.
+
+If using a managed authentication provider, verify user identity on the backend before authorizing protected operations.
+
+Do not store plaintext passwords.
+
+Add clear loading states, validation messages, and error handling.
+
+### 10. CUSTOMER DASHBOARD
+
+Create a professional user dashboard.
+
+Dashboard sections:
+
+* Overview
+* My Profile
+* My Orders
+* My Bookings
+* My Programs
+* Workout Resources
+* Digital Downloads
+* Wishlist
+* Account Settings
+
+Display:
+
+* Upcoming training sessions
+* Recent orders
+* Purchased program access
+* Relevant notifications
+* Account information
+
+Users must only be able to access their own data and purchases.
+
+### 11. ADMIN DASHBOARD
+
+Create a protected administration dashboard.
+
+Only authorized administrator accounts may access it.
+
+Dashboard modules:
+
+A. Overview
+
+* Total orders
+* Total sales
+* Recent orders
+* Upcoming bookings
+* New customer accounts
+* Low-stock products
+
+B. Product Management
+
+* Create products
+* Edit products
+* Upload images
+* Configure variants
+* Set prices
+* Manage inventory
+* Publish or unpublish products
+* Manage discounts
+
+C. Order Management
+
+* View order details
+* Verify payment status
+* Update fulfillment status
+* Add tracking information
+* Process authorized cancellations and refunds
+
+D. Training Program Management
+
+* Create programs
+* Edit exercises
+* Upload authorized videos and documents
+* Set pricing
+* Manage enrollments
+
+E. Booking Management
+
+* View appointments
+* Configure availability
+* Block unavailable time slots
+* Manage cancellations
+* Review rescheduling requests
+
+F. Certification Management
+
+* Upload certificate images
+* Enter certification details
+* Add issuing organization
+* Enter date obtained
+* Add verification links
+
+G. Content Management
+
+* Update homepage sections
+* Update trainer profile
+* Manage gallery images
+* Publish educational articles
+* Manage testimonials
+* Update contact information
+* Update social media links
+
+H. Customer Management
+
+* View authorized customer information
+* Review orders and bookings
+* Manage account status where appropriate
+
+I. Analytics
+
+* Sales by period
+* Best-selling products
+* Booking counts
+* Program enrollments
+* Order status distribution
+
+Use database-backed data rather than hardcoded dashboard statistics.
+
+Protect every admin API endpoint on the server. Hiding admin links in the frontend is not sufficient.
+
+Never allow users to grant themselves administrator permissions.
+
+### 12. CERTIFICATIONS PORTFOLIO
+
+Create a dedicated professional certifications page.
+
+Display each certification in a premium card with:
+
+* Certificate preview
+* Certification title
+* Issuing organization
+* Date obtained
+* Expiry date, if applicable
+* Verification link, if available
+* Short description
+
+Include a larger certificate viewer when a card is selected.
+
+Optimize certificate images for performance.
+
+Allow the administrator to upload and manage certificates.
+
+Do not generate fake certificates or invent accreditation.
+
+Only display authentic credentials supplied by the trainer.
+
+### 13. CONTACT AND LEAD GENERATION
+
+Build a professional contact page.
+
+Include:
+
+* Contact form
+* Name
+* Email
+* Phone, optional
+* Service of interest
+* Message
+* Preferred contact method
+
+Add validation and spam protection.
+
+Save inquiries to the database and provide an admin view.
+
+Display configurable social media links.
+
+Provide a WhatsApp contact button using an administrator-configured phone number.
+
+Do not hardcode a fabricated contact number.
+
+Add clear confirmation and error states to the form.
+
+### 14. DATABASE DESIGN
+
+Design a relational or document database schema suitable for this application.
+
+Core entities should include:
+
+* Users
+* UserRoles
+* Products
+* ProductVariants
+* Categories
+* Inventory
+* Carts
+* Orders
+* OrderItems
+* Payments
+* Coupons
+* TrainingPrograms
+* ProgramExercises
+* Enrollments
+* Exercises
+* Bookings
+* TrainerAvailability
+* Certifications
+* Testimonials
+* GalleryItems
+* ContactInquiries
+* Notifications
+* ShippingInformation
+
+Use appropriate relationships, validation, unique constraints, and indexes.
+
+Store timestamps consistently.
+
+Use server-side authorization for all sensitive operations.
+
+Keep customer data private and collect only the information necessary for the service.
+
+### 15. RECOMMENDED TECH STACK
+
+Use the following stack if supported by the AI Studio environment:
+
+Frontend:
+
+* React
+* TypeScript
+* Vite
+* Tailwind CSS
+* Lucide icons
+* React Router
+* A reliable form validation library
+
+Backend:
+
+* Node.js
+* TypeScript
+* Express or an equivalent supported backend framework
+
+Database:
+
+* PostgreSQL
+* Supabase for managed PostgreSQL, authentication, and storage where appropriate
+
+Payments:
+
+* Razorpay for Indian payments
+
+Email:
+
+* A configurable transactional email provider
+
+File storage:
+
+* Private storage for protected files
+* Public storage only for assets intentionally made public
+
+Deployment:
+
+* A frontend hosting provider
+* A secure backend hosting provider
+* Managed PostgreSQL
+* HTTPS-enabled production configuration
+
+If the environment supports a different native full-stack architecture, choose a compatible stack while preserving all required features.
+
+Do not introduce unnecessary libraries.
+
+Do not mix incompatible framework versions or generate dependencies that cannot be installed together.
+
+Create clear environment variable documentation.
+
+Never put database service-role keys, payment secrets, or private API keys in frontend code.
+
+If Supabase Row Level Security is used, configure and test policies for each protected table.
+
+### 16. DESIGN SYSTEM AND USER EXPERIENCE
+
+Create a consistent, premium visual design.
+
+Use:
+
+* Bold athletic typography
+* Large section headings
+* High-quality photography
+* Consistent spacing
+* Professional cards
+* Subtle shadows and borders
+* Smooth but restrained animations
+* Clear CTA buttons
+* Accessible form controls
+* Responsive navigation
+* Polished empty states
+* Loading skeletons
+* Toast notifications
+* Error messages
+* Confirmation dialogs
+
+Buttons must have meaningful hover, focus, active, and disabled states.
+
+Forms must have labels, validation, and accessible error messages.
+
+Use semantic HTML and accessible contrast.
+
+Respect reduced-motion preferences.
+
+Optimize images, lazy-load below-the-fold media, and avoid unnecessary animations that reduce performance.
+
+Create a consistent design system for colors, typography, buttons, cards, forms, badges, and layout spacing.
+
+The website must look excellent on:
+
+* Mobile phones
+* Tablets
+* Laptops
+* Large desktop monitors
+
+Avoid horizontal overflow, broken layouts, tiny text, and inconsistent spacing.
+
+### 17. SEO AND PERFORMANCE
+
+Implement:
+
+* Page-specific titles
+* Meta descriptions
+* Canonical URLs where appropriate
+* Open Graph metadata
+* Sitemap
+* Robots.txt
+* Descriptive image alt text
+* Clean URL structures
+* Product structured data where accurate
+* Organization and business structured data where applicable
+
+Do not include fake ratings or fabricated review data in structured data.
+
+Optimize page loading and avoid unnecessary JavaScript.
+
+Use pagination or efficient queries for large product catalogs.
+
+Provide custom 404 and error pages.
+
+### 18. SECURITY AND BUSINESS LOGIC
+
+Apply security best practices throughout the application.
+
+Requirements:
+
+* Server-side validation
+* Authentication and role-based authorization
+* Secure session or token handling
+* Protection against unauthorized resource access
+* Rate limiting on sensitive endpoints
+* Input sanitization where appropriate
+* Secure password reset flows
+* CSRF protection where applicable
+* Secure HTTP headers
+* Safe file-upload validation
+* Upload size limits
+* Protection against SQL injection
+* Secrets stored in environment variables
+* Payment signature verification
+* Webhook idempotency
+* Server-side price validation
+* Access-controlled digital downloads
+* Privacy-conscious logging
+* Database backups appropriate to the deployment environment
+
+Never trust role information, payment status, product prices, or ownership claims submitted by the browser.
+
+Do not log passwords, access tokens, payment secrets, or unnecessary sensitive customer information.
+
+Provide a clear privacy policy and configurable legal pages.
+
+Ensure that production configuration does not expose debug details or stack traces.
+
+### 19. TESTING REQUIREMENTS
+
+Create a testing strategy covering:
+
+* Registration and login
+* Role-based authorization
+* Product browsing
+* Cart calculations
+* Coupon validation
+* Stock validation
+* Checkout
+* Payment verification
+* Duplicate payment webhooks
+* Booking availability
+* Double-booking prevention
+* Program purchase and access
+* Protected digital downloads
+* Admin product management
+* Certification uploads
+* Contact form validation
+* Responsive layouts
+
+Include unit tests for critical business logic and integration tests for important backend flows.
+
+If browser-based end-to-end testing is supported, add tests for the main customer journeys.
+
+Do not claim that tests passed unless they were actually executed successfully.
+
+### 20. SAMPLE CONTENT
+
+Create a small amount of clearly identified demonstration data for local development.
+
+Example training programs:
+
+* Beginner Strength Foundation
+* Muscle Building Essentials
+* Home Workout Starter
+
+Example products:
+
+* Resistance Band Set
+* Training Water Bottle
+* Workout Guide PDF
+
+Use INR for pricing.
+
+Clearly mark sample records as demonstration data and keep them separate from production content.
+
+Do not create fake testimonials, fabricated certification records, fake payment confirmations, or false customer transformation stories.
+
+Production mode must not automatically publish development-only sample data.
+
+### 21. REQUIRED PROJECT STRUCTURE
+
+Organize the code professionally.
+
+Separate:
+
+* Pages
+* Components
+* Layouts
+* Hooks
+* API clients
+* Backend routes
+* Controllers or service modules
+* Database models and migrations
+* Authentication
+* Authorization
+* Payment integration
+* Validation schemas
+* Shared types
+* Utilities
+* Tests
+* Static assets
+* Configuration
+
+Avoid a single giant source file.
+
+Use reusable components and maintainable naming conventions.
+
+Provide:
+
+* README.md
+* .env.example
+* Database schema or migrations
+* Seed scripts for development
+* Setup instructions
+* Local development instructions
+* Test commands
+* Build commands
+* Deployment instructions
+* Payment sandbox instructions
+
+Do not include real secrets in the repository.
+
+## F — FORMAT AND DELIVERABLES
+
+Deliver a working full-stack application, not merely a design concept.
+
+Build in the following order:
+
+PHASE 1 — FOUNDATION
+
+* Initialize the project
+* Set up the design system
+* Create routing and shared layouts
+* Build the responsive homepage
+* Implement the navigation and footer
+* Establish the project architecture
+
+PHASE 2 — CORE PAGES
+
+* About Me
+* Training Programs
+* Workout Library
+* Shop
+* Certifications
+* Contact
+
+PHASE 3 — BACKEND
+
+* Database schema
+* Authentication
+* Server-side authorization
+* Product APIs
+* Program APIs
+* Booking APIs
+* Contact APIs
+* File storage
+
+PHASE 4 — CUSTOMER FEATURES
+
+* Customer dashboard
+* Shopping cart
+* Checkout
+* Payment integration
+* Order history
+* Program enrollment
+* Training session booking
+
+PHASE 5 — ADMIN FEATURES
+
+* Admin dashboard
+* Product and inventory management
+* Order management
+* Booking management
+* Program management
+* Certifications management
+* Content management
+
+PHASE 6 — QUALITY AND DEPLOYMENT
+
+* Validation
+* Automated tests
+* Security checks
+* Responsive testing
+* Accessibility improvements
+* SEO
+* Production configuration
+* Documentation
+
+Implement the phases incrementally while keeping the application runnable.
+
+Do not generate empty buttons or nonfunctional links for features that are represented as complete.
+
+If a feature cannot be fully implemented in the current environment, explicitly identify the limitation and provide the actual integration steps instead of pretending it works.
+
+When a database, payment provider, authentication service, or email provider requires credentials, document the required environment variables and setup steps.
+
+Do not block progress by asking for optional details. Use sensible defaults and make configurable information editable.
+
+After implementation, provide a summary of:
+
+1. Features completed
+2. Project structure
+3. Technology stack
+4. Environment variables required
+5. Database setup instructions
+6. Authentication setup
+7. Payment setup
+8. How to run locally
+9. How to run tests
+10. How to deploy
+11. Features that still require configuration
+
+## T — TARGET AUDIENCE
+
+The website serves:
+
+* Beginners who want structured fitness guidance
+* Intermediate trainees who want better workout planning
+* People interested in muscle building and strength
+* Customers who want to purchase fitness products
+* Clients interested in one-to-one personal training
+* Visitors who want to learn about the trainer's qualifications
+* Returning customers who need access to purchases and bookings
+
+Make the experience trustworthy, easy to navigate, mobile-friendly, and suitable for customers in India.
+
+Use clear English and INR pricing by default.
+
+## FINAL INSTRUCTIONS
+
+Prioritize visual quality, real functionality, maintainability, security, and a smooth customer experience.
+
+First inspect the available development environment and select the best compatible architecture.
+
+Then implement the application rather than merely describing it.
+
+Start with a polished, fully responsive homepage and shared design system, then build the remaining features in manageable phases.
+
+After each phase:
+
+* Check for errors
+* Resolve broken imports
+* Verify routes
+* Verify responsive layouts
+* Test relevant interactions
+* Keep the project runnable
+
+Do not remove previously completed functionality when adding new features.
+
+Do not replace working application code with a static mockup.
+
+Do not leave critical functions as TODO comments while claiming the application is complete.
+
+Use real database-backed operations for business functionality wherever the environment permits.
+
+The final result should be a premium, professional fitness coaching and e-commerce platform for the brand TRAIN WITH HARSHIT, ready for configuration, testing, and deployment.

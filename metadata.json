@@ -1,0 +1,6 @@
+{
+  "name": "Train with Harshit — Premium Fitness Coaching & Store",
+  "description": "Official fitness training platform and store for Train with Harshit: personalized coaching, structured workout programs, exercise technique library, certifications, and athletic gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
